@@ -1,0 +1,7 @@
+Trading LLMs (large language models applied to financial markets) combine machine learning, natural language understanding, and quantitative trading techniques. They ingest market data, news, analyst reports, alternative data, and execution outcomes to inform strategy generation, signal classification, and risk control.
+
+A practical trading LLM pipeline includes data ingestion, feature engineering, model training, validation, deployment, and continuous monitoring. Prompts and fine-tuning are often used to adapt general language models to trading workflows, while backtesting and simulation validate model recommendations on historical data.
+
+Risk management is essential: position sizing, drawdown limits, and scenario analysis must be embedded in the LLM workflow to prevent overfitting and unintended market impact. Execution algorithms, market microstructure awareness, and latency constraints shape how recommendations become orders.
+
+Key topics for a trading LLM wiki are model architecture, prompt engineering, market data quality, backtesting, risk management, execution, and monitoring. This knowledge base helps traders, quants, and AI practitioners understand the components and tradeoffs of building LLM-powered trading systems.

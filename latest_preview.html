@@ -1,0 +1,181 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LLM Trading Wiki</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">LLM</div>
+        <div>
+          <h1>Trading Wiki</h1>
+          <p>Knowledge interface for market research</p>
+        </div>
+      </div>
+
+      <div class="search-card">
+        <label for="search">Search pages</label>
+        <input id="search" type="search" placeholder="Search market strategies, risk, signals..." />
+      </div>
+
+      <div class="metric-grid">
+        <div class="metric-card bullish">
+          <span>Research pages</span>
+          <strong id="metricPages">0</strong>
+        </div>
+        <div class="metric-card bearish">
+          <span>Signal notes</span>
+          <strong id="metricNotes">0</strong>
+        </div>
+        <div class="metric-card neutral">
+          <span>Concepts indexed</span>
+          <strong id="metricConcepts">0</strong>
+        </div>
+      </div>
+
+      <div class="section-list" id="sectionList"></div>
+
+      <div class="meta-card">
+        <h3>Market pulse</h3>
+        <p>Browse the LLM trading research collection, view signal summaries, and inspect concept pages with a market-grade interface.</p>
+      </div>
+    </aside>
+
+    <main class="content">
+      <section class="hero-panel card">
+        <div>
+          <p class="eyebrow">Live trading research</p>
+          <h2 id="pageTitle">Market strategy dashboard</h2>
+          <p class="hero-intro">A polished, modern UI for your trading LLM knowledge store. Scan summaries, concepts, and entity pages with confidence.</p>
+          <div class="hero-chips">
+            <span class="chip bullish">Bullish</span>
+            <span class="chip bearish">Bearish</span>
+            <span class="chip neutral">Neutral</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-market-card">
+            <div class="hero-market-label">
+              <span>SPX</span>
+              <span class="trend-chip positive">+2.4%</span>
+            </div>
+            <div class="hero-graph"></div>
+            <div class="price-block">
+              <div>
+                <span>Price</span>
+                <strong>4,591.22</strong>
+              </div>
+              <div>
+                <span>Daily</span>
+                <strong>+34.21</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="market-grid">
+        <div class="chart-card card">
+          <div class="chart-header">
+            <span>Market candlestick</span>
+            <span class="trend-chip positive">Bullish</span>
+          </div>
+          <div class="candlestick-chart" aria-label="candlestick chart">
+            <div class="stick up"><div class="wick"></div><div class="body"></div></div>
+            <div class="stick down"><div class="wick"></div><div class="body"></div></div>
+            <div class="stick up"><div class="wick"></div><div class="body"></div></div>
+            <div class="stick down"><div class="wick"></div><div class="body"></div></div>
+            <div class="stick up"><div class="wick"></div><div class="body"></div></div>
+            <div class="stick up"><div class="wick"></div><div class="body"></div></div>
+            <div class="stick down"><div class="wick"></div><div class="body"></div></div>
+            <div class="stick up"><div class="wick"></div><div class="body"></div></div>
+          </div>
+          <div class="chart-footer">
+            <span>UP 3.2%</span>
+            <span>Last 24h</span>
+          </div>
+        </div>
+
+        <div class="chart-card card">
+          <div class="chart-header">
+            <span>Volume overview</span>
+            <span class="trend-chip negative">Volatile</span>
+          </div>
+          <div class="bar-chart" aria-label="volume bars">
+            <div class="bar" style="height: 48px"></div>
+            <div class="bar" style="height: 64px"></div>
+            <div class="bar" style="height: 38px"></div>
+            <div class="bar" style="height: 72px"></div>
+            <div class="bar" style="height: 54px"></div>
+            <div class="bar" style="height: 90px"></div>
+            <div class="bar" style="height: 60px"></div>
+            <div class="bar" style="height: 82px"></div>
+            <div class="bar" style="height: 56px"></div>
+            <div class="bar" style="height: 68px"></div>
+          </div>
+          <div class="chart-footer">
+            <span>Volume +18%</span>
+            <span>Signals trending</span>
+          </div>
+        </div>
+
+        <div class="chart-card card">
+          <div class="chart-header">
+            <span>Sentiment split</span>
+            <span class="trend-chip positive">AI signal</span>
+          </div>
+          <div class="pie-chart" aria-label="sentiment pie chart">
+            <svg viewBox="0 0 120 120" class="sentiment-pie">
+              <circle cx="60" cy="60" r="48" fill="#eef2ff" />
+              <path d="M60,60 L108,60 A48,48 0 0,1 43.3,100.3 Z" fill="#3b82f6" />
+              <path d="M60,60 L43.3,100.3 A48,48 0 0,1 14.5,52.8 Z" fill="#7c3aed" />
+              <path d="M60,60 L14.5,52.8 A48,48 0 0,1 60,12 Z" fill="#10b981" />
+            </svg>
+            <div class="pie-labels">
+              <div><span class="dot blue"></span>Long</div>
+              <div><span class="dot violet"></span>Neutral</div>
+              <div><span class="dot green"></span>Short</div>
+            </div>
+          </div>
+          <div class="chart-footer">
+            <span>71% positive</span>
+            <span>Signal confidence</span>
+          </div>
+        </div>
+      </section>
+
+      <div class="panel-grid">
+        <section class="card list-card">
+          <div class="section-header">
+            <div>
+              <h3>Knowledge pages</h3>
+              <p class="small-copy">Select a page to inspect its summary or concept details.</p>
+            </div>
+            <span id="pageCount"></span>
+          </div>
+          <div class="page-list" id="pageList"></div>
+        </section>
+
+        <section class="card detail-card" id="detailCard">
+          <div class="detail-meta">
+            <div>
+              <span class="pill" id="pageType"></span>
+              <span class="pill" id="pageTags"></span>
+            </div>
+            <div class="detail-stats" id="pageStats"></div>
+          </div>
+          <article id="pageContent" class="markdown-body"><p>Select a page to view details.</p></article>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
+

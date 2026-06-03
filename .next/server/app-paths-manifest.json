@@ -1,0 +1,4 @@
+{
+  "/api/chat/route": "app/api/chat/route.js",
+  "/api/market/route": "app/api/market/route.js"
+}
